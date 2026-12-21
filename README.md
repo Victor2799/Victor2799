@@ -28,12 +28,6 @@ Python-разработчик, создающий веб-приложения и
 
 **Стек:** Python, Flask, SQLAlchemy, SQLite/PostgreSQL, HTML, CSS, JavaScript.
 
-### [new_project](https://github.com/Victor2799/new_project)
-
-Приложение для анализа CSV-данных и расходных операций.
-
-**Стек:** Python и Flask.
-
 ## Контакты
 
 GitHub-профиль используется как портфолио выполненных проектов и учебных решений.
